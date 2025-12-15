@@ -1,0 +1,105 @@
+body {
+  background: #0f172a;
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  max-width: 700px;
+  margin: 60px auto;
+  background: #020617;
+  padding: 30px;
+  border-radius: 14px;
+  color: #e5e7eb;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button.recording {
+  background: #dc2626;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+textarea {
+  width: 100%;
+  margin-top: 20px;
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px;
+  resize: none;
+}
+.controls {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.icon-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  font-size: 22px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.icon-btn.recording {
+  background: #dc2626;
+}
+
+.hold-btn {
+  padding: 14px 26px;
+  border-radius: 10px;
+  border: none;
+  background: #334155;
+  color: white;
+  cursor: pointer;
+}
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.controls button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.controls button:last-child {
+  background: #dc2626;
+}
+
+.hold-btn {
+  margin-bottom: 16px;
+  background: #334155;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
